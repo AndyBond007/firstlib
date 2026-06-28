@@ -1,0 +1,18 @@
+{
+    "name": "anbprog/firstlib",
+    "description": "My first library for Composer",
+    "type": "library",
+    "license": "LGPL-3.0-or-later",
+    "autoload": {
+        "psr-4": {
+            "Firstlib\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "AndyBond",
+            "email": "79160937104@yandex.ru"
+        }
+    ],
+    "require": {}
+}
